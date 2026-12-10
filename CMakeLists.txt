@@ -166,7 +166,8 @@ set(PINNED_GLM_TAG               "1.0.1")       # example known-good
 set(PINNED_STB_TAG               "master")      # stb doesn't do releases regularly
 set(PINNED_RAPIDOBJ_TAG          "v0.9.1")      # example known-good
 set(PINNED_PEBMEISTER_STL_TAG    "master")      # no releases; default branch
-set(PINNED_GLEW_CMAKE_TAG        "glew-cmake-2.2.0")
+set(PINNED_GLEW_CMAKE_TAG        "master")
+# set(PINNED_GLEW_CMAKE_TAG        "glew-cmake-2.2.0")
 
 # Force static runtime for all MSVC targets (including dependencies)
 if(MSVC)
